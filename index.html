@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Artesanal - Nome da Sua Padaria</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <style>
+        :root {
+            --cor-primaria: #964B00; /* Marrom para destaque */
+            --cor-secundaria: #f2a83e; /* Laranja/dourado para detalhes */
+            --cor-fundo: #fff8e1; /* Creme claro */
+            --cor-texto: #2C1F0C; /* Marrom escuro */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--cor-fundo); 
+            color: var(--cor-texto);
+        }
+        .hero-section {
+            background-color: var(--cor-secundaria);
+            color: var(--cor-texto);
+            padding: 120px 0;
+            text-align: center;
+        }
+        .content-section {
+            padding: 80px 0;
+            min-height: 400px; 
+        }
+        .content-section h2 {
+            border-bottom: 3px solid var(--cor-primaria);
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+        }
+        .bg-light-cream {
+            background-color: #fff8e1;
+        }
+        footer {
+            background-color: var(--cor-primaria);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: var(--cor-secundaria);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: var(--cor-primaria);">
+        <div class="container">
+            <a class="navbar-brand" href="#home">PADARIA Artesanal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historia">Nossa História</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produtos">Cardápio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Localização</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container">
+            <h1>O Sabor da Tradição e o Cheiro do Pão Fresco.</h1>
+            <p class="lead">Desde 1990, unindo qualidade artesanal e os melhores ingredientes para sua família.</p>
+        </div>
+    </header>
+
+    <section id="historia" class="content-section bg-light-cream">
+        <div class="container">
+            <h2 class="text-center">Nossa História e a Arte de Fazer Pão</h2>
+            <div class="row"><div class="col-md-12">
+                <p>Nossa padaria nasceu do sonho de trazer de volta a verdadeira arte da panificação, valorizando o tempo de fermentação, a qualidade dos grãos e a paixão em cada fornada. Não somos apenas um ponto de venda, somos um ateliê de sabores artesanais, onde a tradição se encontra com a inovação. (1/6)</p>
+                <p>Tudo começou com a Dona Maria, que herdou as receitas secretas da sua avó. Ela transformou uma pequena cozinha em um celeiro de pães rústicos e doces caseiros, conquistando o paladar de todos os vizinhos. A qualidade nunca foi negociável, e essa é a promessa que mantemos até hoje. (2/6)</p>
+                <p>O segredo do nosso pão está na massa madre, que cultivamos e alimentamos diariamente, garantindo um pão com casca crocante, miolo aerado e sabor levemente ácido e complexo. Esse processo lento não é apenas técnica, é respeito pelo alimento e por quem o consome. (3/6)</p>
+                <p>Além dos pães, nossa missão se estende a criar um ambiente acolhedor. Queremos que cada cliente se sinta em casa, envolvido pelo aroma de café fresco e baunilha, tornando a visita à padaria um momento de conforto e prazer em meio à correria do dia a dia. (4/6)</p>
+                <p>Hoje, nossa equipe é composta por padeiros dedicados e confeiteiros talentosos que compartilham a mesma filosofia: excelência sem atalhos. Continuamos a estudar técnicas milenares e a explorar novos ingredientes, mantendo sempre o coração em cada receita. (5/6)</p>
+                <p>Nossa jornada é marcada pela gratidão aos clientes que nos acompanham há décadas. É por vocês que acordamos antes do sol nascer, garantindo que o seu café da manhã comece com o melhor pão artesanal da região. (6/6)</p>
+            </div></div>
+        </div>
+    </section>
+
+    <section id="produtos" class="content-section" style="background-color: #f2f2f2;">
+        <div class="container">
+            <h2 class="text-center">Nosso Cardápio: Pães, Doces e Cafés</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>A Seção Salgada</h3>
+                    <p>A estrela da casa é o Pão de Fermentação Natural, disponível em diversas versões: o Clássico Campanha, o Integral com Sementes e o Pão de Queijo Mineiro. Todos são feitos com farinha importada e fermentados por mais de 12 horas. (1/6)</p>
+                    <p>Também oferecemos uma linha completa de salgados e sanduíches gourmet, ideais para um almoço rápido e delicioso. Nosso pão na chapa é famoso, e é servido com manteiga ghee, proporcionando um sabor inigualável. (2/6)</p>
+                    <p>Os clientes adoram nosso croissant de queijo e presunto, preparado com massa folhada feita na hora e ingredientes de alta qualidade. É a opção perfeita para começar o dia com energia e muito sabor. (3/6)</p>
+                </div>
+                <div class="col-md-6">
+                    <h3>A Seção Doce e Cafeteria</h3>
+                    <p>Nossa vitrine de doces é irresistível, incluindo o tradicional Bolo de Cenoura com cobertura de chocolate belga e tortas de frutas da estação. Cada doce é preparado com carinho e sem conservantes artificiais. (4/6)</p>
+                    <p>O café é um capítulo à parte: trabalhamos apenas com grãos selecionados, torrados de forma média para garantir o equilíbrio perfeito entre acidez e corpo. Experimente nosso Cappuccino com canela polvilhada. (5/6)</p>
+                    <p>Para quem busca algo leve, temos iogurtes artesanais e saladas de frutas frescas, sempre acompanhados de uma granola caseira. Assim, atendemos a todos os paladares e necessidades nutricionais. (6/6)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contato" class="content-section bg-light-cream">
+        <div class="container">
+            <h2 class="text-center">Nossos Horários e Localização</h2>
+            <div class="row"><div class="col-md-12">
+                <p>Nossa padaria está localizada no coração do bairro, de fácil acesso e com estacionamento conveniente para nossos clientes. Visite-nos e sinta o cheiro inconfundível do pão recém-saído do forno. (1/6)</p>
+                <p>Estamos abertos todos os dias, de segunda a sábado das 6h30 às 20h, e nos domingos e feriados das 7h às 13h. Venha tomar seu café da manhã conosco ou fazer sua encomenda para a semana. (2/6)</p>
+                <p>Para encomendas de pães especiais ou bolos para eventos, solicitamos que o pedido seja feito com pelo menos 48 horas de antecedência, garantindo a qualidade e o frescor dos ingredientes. (3/6)</p>
+                <p>Você pode entrar em contato conosco pelo telefone (XX) XXXX-XXXX ou enviando um e-mail para **encomendas@nomedasuapadaria.com**. Responderemos o mais breve possível. (4/6)</p>
+                <p>Aceitamos todas as principais bandeiras de cartão de crédito e débito, além de pagamentos via PIX. Nossa prioridade é oferecer uma experiência de compra rápida e descomplicada. (5/6)</p>
+                <p>Aguardamos sua visita em nosso endereço: Rua da Panificação, 123, Bairro Saboroso. Estamos ansiosos para te receber! (6/6)</p>
+            </div></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Padaria Artesanal. Desenvolvido para a Atividade Integradora.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
